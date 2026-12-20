@@ -1,0 +1,521 @@
+2026-11-25 18:32:06,418 INFO regcheck service started version=2.9.4 workers=1
+2026-11-26 00:50:59,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7302 registration_number=27BRKN2014PC481 director_name=OMKAR VELANKAR
+2026-11-26 00:50:59,589 INFO regcheck source_reply http=200 elapsed_ms=589 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2014", "EntityStatus": "LIVE"}, "ref": "HCD-PC481", "source": "HaldenCorporateData"}
+2026-11-26 00:50:59,592 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7302 amount=6.00
+2026-11-26 00:50:59,595 INFO uvicorn.access 10.20.4.9:62644 - "POST /screen HTTP/1.1" 200
+2026-11-26 01:02:48,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7305 registration_number=29QLMR2017LL236 director_name=RHEA DASTOOR
+2026-11-26 01:02:48,299 INFO regcheck source_reply http=200 elapsed_ms=299 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2017", "EntityStatus": "LIVE"}, "ref": "HCD-LL236", "source": "HaldenCorporateData"}
+2026-11-26 01:02:48,303 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7305 amount=6.00
+2026-11-26 01:02:48,307 INFO uvicorn.access 10.20.4.9:46820 - "POST /screen HTTP/1.1" 200
+2026-11-26 01:12:06,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7308 registration_number=27FNWK2016PB253 director_name=RHEA DASTOOR
+2026-11-26 01:12:06,670 INFO regcheck source_reply http=200 elapsed_ms=670 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LIMITED", "IncorpDate": "17/03/2016", "EntityStatus": "LIVE"}, "ref": "HCD-PB253", "source": "HaldenCorporateData"}
+2026-11-26 01:12:06,672 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7308 amount=6.00
+2026-11-26 01:12:06,674 INFO uvicorn.access 10.20.4.9:46964 - "POST /screen HTTP/1.1" 200
+2026-11-26 01:26:03,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7311 registration_number=33TNBY2011PC310 director_name=RHEA DASTOOR
+2026-11-26 01:26:03,543 INFO regcheck source_reply http=200 elapsed_ms=543 body={"state": "DONE", "entity": null, "note": "No entity on register", "source": "HaldenCorporateData"}
+2026-11-26 01:26:03,545 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7311 amount=6.00
+2026-11-26 01:26:03,546 INFO uvicorn.access 10.20.4.9:60080 - "POST /screen HTTP/1.1" 200
+2026-11-26 01:34:56,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7314 registration_number=24VRDL2019PC812 director_name=TANVI MARKANDE
+2026-11-26 01:34:56,312 INFO regcheck source_reply http=200 elapsed_ms=312 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2019", "EntityStatus": "LIVE"}, "ref": "HCD-PC812", "source": "HaldenCorporateData"}
+2026-11-26 01:34:56,316 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7314 amount=6.00
+2026-11-26 01:34:56,321 INFO uvicorn.access 10.20.4.9:42275 - "POST /screen HTTP/1.1" 200
+2026-11-26 01:47:01,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7317 registration_number=19CRWN2020LL692 director_name=OMKAR VELANKAR
+2026-11-26 01:47:01,499 INFO regcheck source_reply http=200 elapsed_ms=499 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2020", "EntityStatus": "LIVE"}, "ref": "HCD-LL692", "source": "HaldenCorporateData"}
+2026-11-26 01:47:01,502 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7317 amount=6.00
+2026-11-26 01:47:01,505 INFO uvicorn.access 10.20.4.9:44573 - "POST /screen HTTP/1.1" 200
+2026-11-26 01:57:02,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7320 registration_number=27HSKT2015PC147 director_name=OMKAR VELANKAR
+2026-11-26 01:57:02,524 INFO regcheck source_reply http=200 elapsed_ms=524 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2015", "EntityStatus": "LIVE"}, "ref": "HCD-PC147", "source": "HaldenCorporateData"}
+2026-11-26 01:57:02,528 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7320 amount=6.00
+2026-11-26 01:57:02,530 INFO uvicorn.access 10.20.4.9:58989 - "POST /screen HTTP/1.1" 200
+2026-11-26 02:04:39,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7323 registration_number=29MDLW2013PC538 director_name=OMKAR VELANKAR
+2026-11-26 02:04:39,365 INFO regcheck source_reply http=503 elapsed_ms=365 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:04:39,367 INFO uvicorn.access 10.20.4.9:61304 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:04:40,391 INFO regcheck request received org=org_sorrel submission_id=SRL-7323 registration_number=29MDLW2013PC538 director_name=OMKAR VELANKAR
+2026-11-26 02:04:41,107 INFO regcheck source_reply http=503 elapsed_ms=716 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:04:41,114 INFO uvicorn.access 10.20.4.9:51756 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:04:42,120 INFO regcheck request received org=org_sorrel submission_id=SRL-7323 registration_number=29MDLW2013PC538 director_name=OMKAR VELANKAR
+2026-11-26 02:04:42,434 INFO regcheck source_reply http=503 elapsed_ms=314 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:04:42,442 INFO uvicorn.access 10.20.4.9:46480 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:04:43,445 INFO regcheck request received org=org_sorrel submission_id=SRL-7323 registration_number=29MDLW2013PC538 director_name=OMKAR VELANKAR
+2026-11-26 02:04:43,714 INFO regcheck source_reply http=503 elapsed_ms=269 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:04:43,719 INFO uvicorn.access 10.20.4.9:53890 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:04:44,726 INFO regcheck request received org=org_sorrel submission_id=SRL-7323 registration_number=29MDLW2013PC538 director_name=OMKAR VELANKAR
+2026-11-26 02:04:45,169 INFO regcheck source_reply http=503 elapsed_ms=443 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:04:45,171 INFO uvicorn.access 10.20.4.9:48281 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:13:58,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7326 registration_number=07PRSM2018PB264 director_name=RHEA DASTOOR
+2026-11-26 02:13:58,667 INFO regcheck source_reply http=503 elapsed_ms=667 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:13:58,669 INFO uvicorn.access 10.20.4.9:52342 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:13:59,696 INFO regcheck request received org=org_sorrel submission_id=SRL-7326 registration_number=07PRSM2018PB264 director_name=RHEA DASTOOR
+2026-11-26 02:14:00,294 INFO regcheck source_reply http=503 elapsed_ms=598 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:14:00,299 INFO uvicorn.access 10.20.4.9:47334 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:14:01,303 INFO regcheck request received org=org_sorrel submission_id=SRL-7326 registration_number=07PRSM2018PB264 director_name=RHEA DASTOOR
+2026-11-26 02:14:01,785 INFO regcheck source_reply http=503 elapsed_ms=482 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:14:01,791 INFO uvicorn.access 10.20.4.9:58965 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:14:02,817 INFO regcheck request received org=org_sorrel submission_id=SRL-7326 registration_number=07PRSM2018PB264 director_name=RHEA DASTOOR
+2026-11-26 02:14:03,499 INFO regcheck source_reply http=503 elapsed_ms=682 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:14:03,503 INFO uvicorn.access 10.20.4.9:48076 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:14:04,508 INFO regcheck request received org=org_sorrel submission_id=SRL-7326 registration_number=07PRSM2018PB264 director_name=RHEA DASTOOR
+2026-11-26 02:14:04,893 INFO regcheck source_reply http=503 elapsed_ms=385 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-26 02:14:04,896 INFO uvicorn.access 10.20.4.9:49292 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:26:25,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7329 registration_number=33KSTR2012LL853 director_name=OMKAR VELANKAR
+2026-11-26 02:26:25,380 INFO regcheck source_reply http=200 elapsed_ms=380 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2012", "EntityStatus": "LIVE"}, "ref": "HCD-LL853", "source": "HaldenCorporateData"}
+2026-11-26 02:26:25,381 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7329 amount=6.00
+2026-11-26 02:26:25,384 INFO uvicorn.access 10.20.4.9:55571 - "POST /screen HTTP/1.1" 200
+2026-11-26 02:34:49,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7332 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-26 02:34:49,636 INFO regcheck source_reply http=200 elapsed_ms=636 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-26 02:34:49,638 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7332 amount=6.00
+2026-11-26 02:34:49,642 INFO uvicorn.access 10.20.4.9:61218 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:34:50,646 INFO regcheck request received org=org_sorrel submission_id=SRL-7332 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-26 02:34:51,102 INFO regcheck source_reply http=200 elapsed_ms=456 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-26 02:34:51,105 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7332 amount=6.00
+2026-11-26 02:34:51,109 INFO uvicorn.access 10.20.4.9:54929 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:34:52,120 INFO regcheck request received org=org_sorrel submission_id=SRL-7332 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-26 02:34:52,384 INFO regcheck source_reply http=200 elapsed_ms=264 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-26 02:34:52,387 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7332 amount=6.00
+2026-11-26 02:34:52,388 INFO uvicorn.access 10.20.4.9:44553 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:34:53,410 INFO regcheck request received org=org_sorrel submission_id=SRL-7332 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-26 02:34:53,764 INFO regcheck source_reply http=200 elapsed_ms=354 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-26 02:34:53,767 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7332 amount=6.00
+2026-11-26 02:34:53,771 INFO uvicorn.access 10.20.4.9:59328 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:34:54,780 INFO regcheck request received org=org_sorrel submission_id=SRL-7332 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-26 02:34:55,161 INFO regcheck source_reply http=200 elapsed_ms=381 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-26 02:34:55,162 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7332 amount=6.00
+2026-11-26 02:34:55,167 INFO uvicorn.access 10.20.4.9:52071 - "POST /screen HTTP/1.1" 502
+2026-11-26 02:46:22,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7335 registration_number=27OKWD2021PC629 director_name=RHEA DASTOOR
+2026-11-26 02:46:22,328 INFO regcheck source_reply http=200 elapsed_ms=328 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2021", "EntityStatus": "LIVE"}, "ref": "HCD-PC629", "source": "HaldenCorporateData"}
+2026-11-26 02:46:22,330 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7335 amount=6.00
+2026-11-26 02:46:22,334 INFO uvicorn.access 10.20.4.9:59377 - "POST /screen HTTP/1.1" 200
+2026-11-26 02:56:44,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7338 registration_number=19TRNL2010LL375 director_name=OMKAR VELANKAR
+2026-11-26 02:56:44,490 INFO regcheck source_reply http=200 elapsed_ms=490 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2010", "EntityStatus": "LIVE"}, "ref": "HCD-LL375", "source": "HaldenCorporateData"}
+2026-11-26 02:56:44,491 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7338 amount=6.00
+2026-11-26 02:56:44,495 INFO uvicorn.access 10.20.4.9:52081 - "POST /screen HTTP/1.1" 200
+2026-11-26 03:05:52,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7341 registration_number=29BYRN2016PC846 director_name=TANVI MARKANDE
+2026-11-26 03:05:52,357 INFO regcheck source_reply http=200 elapsed_ms=357 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2016", "EntityStatus": "LIVE"}, "ref": "HCD-PC846", "source": "HaldenCorporateData"}
+2026-11-26 03:05:52,361 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7341 amount=6.00
+2026-11-26 03:05:52,362 INFO uvicorn.access 10.20.4.9:47671 - "POST /screen HTTP/1.1" 200
+2026-11-26 03:19:38,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7344 registration_number=07GLDN2022PC913 director_name=TANVI MARKANDE
+2026-11-26 03:19:38,672 INFO regcheck source_reply http=200 elapsed_ms=672 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2022", "EntityStatus": "LIVE"}, "ref": "HCD-PC913", "source": "HaldenCorporateData"}
+2026-11-26 03:19:38,676 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7344 amount=6.00
+2026-11-26 03:19:38,680 INFO uvicorn.access 10.20.4.9:43680 - "POST /screen HTTP/1.1" 200
+2026-11-26 03:27:50,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7347 registration_number=33WVRL2014LL582 director_name=RHEA DASTOOR
+2026-11-26 03:27:50,495 INFO regcheck source_reply http=200 elapsed_ms=495 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2014", "EntityStatus": "LIVE"}, "ref": "HCD-LL582", "source": "HaldenCorporateData"}
+2026-11-26 03:27:50,499 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7347 amount=6.00
+2026-11-26 03:27:50,504 INFO uvicorn.access 10.20.4.9:60573 - "POST /screen HTTP/1.1" 200
+2026-11-26 09:54:17,000 INFO regcheck request received org=org_brightferry submission_id=BFL-238 registration_number=27DRFT2013PC164 director_name=RHEA DASTOOR
+2026-11-26 09:54:17,393 INFO regcheck source_reply http=200 elapsed_ms=393 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2013", "EntityStatus": "LIVE"}, "ref": "HCD-PC164", "source": "HaldenCorporateData"}
+2026-11-26 09:54:17,396 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-238 amount=6.00
+2026-11-26 09:54:17,397 INFO uvicorn.access 10.20.8.33:49697 - "POST /screen HTTP/1.1" 200
+2026-11-26 10:55:45,000 INFO regcheck request received org=org_brightferry submission_id=BFL-239 registration_number=29HRBR2018LL427 director_name=TANVI MARKANDE
+2026-11-26 10:55:45,275 INFO regcheck source_reply http=200 elapsed_ms=275 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2018", "EntityStatus": "LIVE"}, "ref": "HCD-LL427", "source": "HaldenCorporateData"}
+2026-11-26 10:55:45,279 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-239 amount=6.00
+2026-11-26 10:55:45,280 INFO uvicorn.access 10.20.8.33:53364 - "POST /screen HTTP/1.1" 200
+2026-11-26 11:43:45,000 INFO regcheck request received org=org_brightferry submission_id=BFL-240 registration_number=24MNRS2011PB739 director_name=RHEA DASTOOR
+2026-11-26 11:43:45,679 INFO regcheck source_reply http=200 elapsed_ms=679 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LIMITED", "IncorpDate": "17/03/2011", "EntityStatus": "LIVE"}, "ref": "HCD-PB739", "source": "HaldenCorporateData"}
+2026-11-26 11:43:45,683 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-240 amount=6.00
+2026-11-26 11:43:45,686 INFO uvicorn.access 10.20.8.33:50556 - "POST /screen HTTP/1.1" 200
+2026-11-26 12:56:59,000 INFO regcheck request received org=org_brightferry submission_id=BFL-241 registration_number=33QYSD2016LL581 director_name=OMKAR VELANKAR
+2026-11-26 12:56:59,569 INFO regcheck source_reply http=200 elapsed_ms=569 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2016", "EntityStatus": "LIVE"}, "ref": "HCD-LL581", "source": "HaldenCorporateData"}
+2026-11-26 12:56:59,572 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-241 amount=6.00
+2026-11-26 12:56:59,575 INFO uvicorn.access 10.20.8.33:49968 - "POST /screen HTTP/1.1" 200
+2026-11-26 13:52:38,000 INFO regcheck request received org=org_brightferry submission_id=BFL-242 registration_number=07LGHT2020PC256 director_name=TANVI MARKANDE
+2026-11-26 13:52:38,608 INFO regcheck source_reply http=200 elapsed_ms=608 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2020", "EntityStatus": "LIVE"}, "ref": "HCD-PC256", "source": "HaldenCorporateData"}
+2026-11-26 13:52:38,609 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-242 amount=6.00
+2026-11-26 13:52:38,613 INFO uvicorn.access 10.20.8.33:54748 - "POST /screen HTTP/1.1" 200
+2026-11-26 14:59:07,000 INFO regcheck request received org=org_brightferry submission_id=BFL-243 registration_number=19DCKS2014LL348 director_name=RHEA DASTOOR
+2026-11-26 14:59:07,473 INFO regcheck source_reply http=200 elapsed_ms=473 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LLP", "IncorpDate": "17/03/2014", "EntityStatus": "LIVE"}, "ref": "HCD-LL348", "source": "HaldenCorporateData"}
+2026-11-26 14:59:07,476 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-243 amount=6.00
+2026-11-26 14:59:07,477 INFO uvicorn.access 10.20.8.33:63643 - "POST /screen HTTP/1.1" 200
+2026-11-27 00:54:57,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7421 registration_number=29ALDR2015PC184 director_name=OMKAR VELANKAR
+2026-11-27 00:54:57,434 INFO regcheck source_reply http=200 elapsed_ms=434 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2015", "EntityStatus": "LIVE"}, "ref": "HCD-PC184", "source": "HaldenCorporateData"}
+2026-11-27 00:54:57,437 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7421 amount=6.00
+2026-11-27 00:54:57,442 INFO uvicorn.access 10.20.4.9:45792 - "POST /screen HTTP/1.1" 200
+2026-11-27 01:03:58,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7424 registration_number=19BRCH2012LL463 director_name=OMKAR VELANKAR
+2026-11-27 01:03:58,325 INFO regcheck source_reply http=200 elapsed_ms=325 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2012-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL463", "source": "HaldenCorporateData"}
+2026-11-27 01:03:58,329 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7424 amount=6.00
+2026-11-27 01:03:58,333 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:03:58,338 INFO uvicorn.access 10.20.4.9:44962 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:03:59,364 INFO regcheck request received org=org_sorrel submission_id=SRL-7424 registration_number=19BRCH2012LL463 director_name=OMKAR VELANKAR
+2026-11-27 01:04:00,028 INFO regcheck source_reply http=200 elapsed_ms=664 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2012-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL463", "source": "HaldenCorporateData"}
+2026-11-27 01:04:00,029 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7424 amount=6.00
+2026-11-27 01:04:00,033 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:04:00,034 INFO uvicorn.access 10.20.4.9:42213 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:04:01,043 INFO regcheck request received org=org_sorrel submission_id=SRL-7424 registration_number=19BRCH2012LL463 director_name=OMKAR VELANKAR
+2026-11-27 01:04:01,735 INFO regcheck source_reply http=200 elapsed_ms=692 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2012-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL463", "source": "HaldenCorporateData"}
+2026-11-27 01:04:01,736 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7424 amount=6.00
+2026-11-27 01:04:01,738 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:04:01,741 INFO uvicorn.access 10.20.4.9:54331 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:04:02,749 INFO regcheck request received org=org_sorrel submission_id=SRL-7424 registration_number=19BRCH2012LL463 director_name=OMKAR VELANKAR
+2026-11-27 01:04:03,331 INFO regcheck source_reply http=200 elapsed_ms=582 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2012-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL463", "source": "HaldenCorporateData"}
+2026-11-27 01:04:03,333 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7424 amount=6.00
+2026-11-27 01:04:03,335 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:04:03,337 INFO uvicorn.access 10.20.4.9:61382 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:04:04,362 INFO regcheck request received org=org_sorrel submission_id=SRL-7424 registration_number=19BRCH2012LL463 director_name=OMKAR VELANKAR
+2026-11-27 01:04:05,095 INFO regcheck source_reply http=200 elapsed_ms=733 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2012-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL463", "source": "HaldenCorporateData"}
+2026-11-27 01:04:05,099 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7424 amount=6.00
+2026-11-27 01:04:05,103 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:04:05,106 INFO uvicorn.access 10.20.4.9:61016 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:14:04,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7427 registration_number=27CDRN2019PC572 director_name=TANVI MARKANDE
+2026-11-27 01:14:04,385 INFO regcheck source_reply http=200 elapsed_ms=385 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2019", "EntityStatus": "LIVE"}, "ref": "HCD-PC572", "source": "HaldenCorporateData"}
+2026-11-27 01:14:04,386 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7427 amount=6.00
+2026-11-27 01:14:04,388 INFO uvicorn.access 10.20.4.9:44940 - "POST /screen HTTP/1.1" 200
+2026-11-27 01:22:09,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7430 registration_number=33DNBR2017LL219 director_name=TANVI MARKANDE
+2026-11-27 01:22:09,351 INFO regcheck source_reply http=200 elapsed_ms=351 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2017-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL219", "source": "HaldenCorporateData"}
+2026-11-27 01:22:09,353 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7430 amount=6.00
+2026-11-27 01:22:09,358 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:22:09,361 INFO uvicorn.access 10.20.4.9:50651 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:22:10,381 INFO regcheck request received org=org_sorrel submission_id=SRL-7430 registration_number=33DNBR2017LL219 director_name=TANVI MARKANDE
+2026-11-27 01:22:10,641 INFO regcheck source_reply http=200 elapsed_ms=260 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2017-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL219", "source": "HaldenCorporateData"}
+2026-11-27 01:22:10,642 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7430 amount=6.00
+2026-11-27 01:22:10,648 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:22:10,649 INFO uvicorn.access 10.20.4.9:60755 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:22:11,661 INFO regcheck request received org=org_sorrel submission_id=SRL-7430 registration_number=33DNBR2017LL219 director_name=TANVI MARKANDE
+2026-11-27 01:22:11,903 INFO regcheck source_reply http=200 elapsed_ms=242 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2017-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL219", "source": "HaldenCorporateData"}
+2026-11-27 01:22:11,905 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7430 amount=6.00
+2026-11-27 01:22:11,907 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:22:11,909 INFO uvicorn.access 10.20.4.9:52486 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:22:12,938 INFO regcheck request received org=org_sorrel submission_id=SRL-7430 registration_number=33DNBR2017LL219 director_name=TANVI MARKANDE
+2026-11-27 01:22:13,369 INFO regcheck source_reply http=200 elapsed_ms=431 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2017-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL219", "source": "HaldenCorporateData"}
+2026-11-27 01:22:13,371 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7430 amount=6.00
+2026-11-27 01:22:13,375 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:22:13,380 INFO uvicorn.access 10.20.4.9:54977 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:22:14,389 INFO regcheck request received org=org_sorrel submission_id=SRL-7430 registration_number=33DNBR2017LL219 director_name=TANVI MARKANDE
+2026-11-27 01:22:15,047 INFO regcheck source_reply http=200 elapsed_ms=658 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2017-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL219", "source": "HaldenCorporateData"}
+2026-11-27 01:22:15,050 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7430 amount=6.00
+2026-11-27 01:22:15,053 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:22:15,058 INFO uvicorn.access 10.20.4.9:58421 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:34:54,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7433 registration_number=24ELMS2014PB836 director_name=RHEA DASTOOR
+2026-11-27 01:34:54,531 INFO regcheck source_reply http=200 elapsed_ms=531 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LIMITED", "IncorpDate": "17/03/2014", "EntityStatus": "LIVE"}, "ref": "HCD-PB836", "source": "HaldenCorporateData"}
+2026-11-27 01:34:54,535 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7433 amount=6.00
+2026-11-27 01:34:54,537 INFO uvicorn.access 10.20.4.9:62616 - "POST /screen HTTP/1.1" 200
+2026-11-27 01:44:25,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7436 registration_number=07FRWD2016LL754 director_name=OMKAR VELANKAR
+2026-11-27 01:44:25,601 INFO regcheck source_reply http=200 elapsed_ms=601 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2016-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL754", "source": "HaldenCorporateData"}
+2026-11-27 01:44:25,604 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7436 amount=6.00
+2026-11-27 01:44:25,609 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:44:25,613 INFO uvicorn.access 10.20.4.9:42294 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:44:26,626 INFO regcheck request received org=org_sorrel submission_id=SRL-7436 registration_number=07FRWD2016LL754 director_name=OMKAR VELANKAR
+2026-11-27 01:44:27,053 INFO regcheck source_reply http=200 elapsed_ms=427 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2016-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL754", "source": "HaldenCorporateData"}
+2026-11-27 01:44:27,055 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7436 amount=6.00
+2026-11-27 01:44:27,059 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:44:27,063 INFO uvicorn.access 10.20.4.9:47899 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:44:28,078 INFO regcheck request received org=org_sorrel submission_id=SRL-7436 registration_number=07FRWD2016LL754 director_name=OMKAR VELANKAR
+2026-11-27 01:44:28,349 INFO regcheck source_reply http=200 elapsed_ms=271 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2016-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL754", "source": "HaldenCorporateData"}
+2026-11-27 01:44:28,350 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7436 amount=6.00
+2026-11-27 01:44:28,355 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:44:28,359 INFO uvicorn.access 10.20.4.9:51344 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:44:29,387 INFO regcheck request received org=org_sorrel submission_id=SRL-7436 registration_number=07FRWD2016LL754 director_name=OMKAR VELANKAR
+2026-11-27 01:44:29,763 INFO regcheck source_reply http=200 elapsed_ms=376 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2016-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL754", "source": "HaldenCorporateData"}
+2026-11-27 01:44:29,767 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7436 amount=6.00
+2026-11-27 01:44:29,770 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:44:29,773 INFO uvicorn.access 10.20.4.9:53010 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:44:30,776 INFO regcheck request received org=org_sorrel submission_id=SRL-7436 registration_number=07FRWD2016LL754 director_name=OMKAR VELANKAR
+2026-11-27 01:44:31,291 INFO regcheck source_reply http=200 elapsed_ms=515 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2016-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL754", "source": "HaldenCorporateData"}
+2026-11-27 01:44:31,295 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7436 amount=6.00
+2026-11-27 01:44:31,300 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 01:44:31,303 INFO uvicorn.access 10.20.4.9:46672 - "POST /screen HTTP/1.1" 500
+2026-11-27 01:55:51,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7439 registration_number=29GRVS2011PC391 director_name=RHEA DASTOOR
+2026-11-27 01:55:51,722 INFO regcheck source_reply http=200 elapsed_ms=722 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2011", "EntityStatus": "LIVE"}, "ref": "HCD-PC391", "source": "HaldenCorporateData"}
+2026-11-27 01:55:51,723 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7439 amount=6.00
+2026-11-27 01:55:51,728 INFO uvicorn.access 10.20.4.9:58576 - "POST /screen HTTP/1.1" 200
+2026-11-27 02:02:52,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7442 registration_number=27HTHR2020LL128 director_name=RHEA DASTOOR
+2026-11-27 02:02:52,649 INFO regcheck source_reply http=503 elapsed_ms=649 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:02:52,653 INFO uvicorn.access 10.20.4.9:55423 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:02:53,676 INFO regcheck request received org=org_sorrel submission_id=SRL-7442 registration_number=27HTHR2020LL128 director_name=RHEA DASTOOR
+2026-11-27 02:02:54,328 INFO regcheck source_reply http=503 elapsed_ms=652 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:02:54,330 INFO uvicorn.access 10.20.4.9:55955 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:02:55,344 INFO regcheck request received org=org_sorrel submission_id=SRL-7442 registration_number=27HTHR2020LL128 director_name=RHEA DASTOOR
+2026-11-27 02:02:55,947 INFO regcheck source_reply http=503 elapsed_ms=603 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:02:55,951 INFO uvicorn.access 10.20.4.9:42871 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:02:56,966 INFO regcheck request received org=org_sorrel submission_id=SRL-7442 registration_number=27HTHR2020LL128 director_name=RHEA DASTOOR
+2026-11-27 02:02:57,577 INFO regcheck source_reply http=503 elapsed_ms=611 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:02:57,583 INFO uvicorn.access 10.20.4.9:63010 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:02:58,608 INFO regcheck request received org=org_sorrel submission_id=SRL-7442 registration_number=27HTHR2020LL128 director_name=RHEA DASTOOR
+2026-11-27 02:02:58,992 INFO regcheck source_reply http=503 elapsed_ms=384 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:02:58,995 INFO uvicorn.access 10.20.4.9:60737 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:13:24,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7445 registration_number=19IVRY2013PC685 director_name=RHEA DASTOOR
+2026-11-27 02:13:24,738 INFO regcheck source_reply http=503 elapsed_ms=738 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:13:24,743 INFO uvicorn.access 10.20.4.9:58776 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:13:25,747 INFO regcheck request received org=org_sorrel submission_id=SRL-7445 registration_number=19IVRY2013PC685 director_name=RHEA DASTOOR
+2026-11-27 02:13:26,392 INFO regcheck source_reply http=503 elapsed_ms=645 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:13:26,398 INFO uvicorn.access 10.20.4.9:63494 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:13:27,420 INFO regcheck request received org=org_sorrel submission_id=SRL-7445 registration_number=19IVRY2013PC685 director_name=RHEA DASTOOR
+2026-11-27 02:13:27,948 INFO regcheck source_reply http=503 elapsed_ms=528 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:13:27,950 INFO uvicorn.access 10.20.4.9:61337 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:13:28,976 INFO regcheck request received org=org_sorrel submission_id=SRL-7445 registration_number=19IVRY2013PC685 director_name=RHEA DASTOOR
+2026-11-27 02:13:29,720 INFO regcheck source_reply http=503 elapsed_ms=744 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:13:29,724 INFO uvicorn.access 10.20.4.9:58418 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:13:30,753 INFO regcheck request received org=org_sorrel submission_id=SRL-7445 registration_number=19IVRY2013PC685 director_name=RHEA DASTOOR
+2026-11-27 02:13:31,320 INFO regcheck source_reply http=503 elapsed_ms=567 body=<html><body><h2>Service Unavailable</h2><p>Please try again shortly.</p></body></html>
+2026-11-27 02:13:31,326 INFO uvicorn.access 10.20.4.9:49800 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:27:04,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7448 registration_number=33JNPR2018LL947 director_name=OMKAR VELANKAR
+2026-11-27 02:27:04,717 INFO regcheck source_reply http=200 elapsed_ms=717 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2018-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL947", "source": "HaldenCorporateData"}
+2026-11-27 02:27:04,720 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7448 amount=6.00
+2026-11-27 02:27:04,722 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:27:04,724 INFO uvicorn.access 10.20.4.9:52081 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:27:05,751 INFO regcheck request received org=org_sorrel submission_id=SRL-7448 registration_number=33JNPR2018LL947 director_name=OMKAR VELANKAR
+2026-11-27 02:27:06,119 INFO regcheck source_reply http=200 elapsed_ms=368 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2018-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL947", "source": "HaldenCorporateData"}
+2026-11-27 02:27:06,120 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7448 amount=6.00
+2026-11-27 02:27:06,123 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:27:06,124 INFO uvicorn.access 10.20.4.9:63584 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:27:07,148 INFO regcheck request received org=org_sorrel submission_id=SRL-7448 registration_number=33JNPR2018LL947 director_name=OMKAR VELANKAR
+2026-11-27 02:27:07,677 INFO regcheck source_reply http=200 elapsed_ms=529 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2018-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL947", "source": "HaldenCorporateData"}
+2026-11-27 02:27:07,680 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7448 amount=6.00
+2026-11-27 02:27:07,686 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:27:07,687 INFO uvicorn.access 10.20.4.9:44630 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:27:08,715 INFO regcheck request received org=org_sorrel submission_id=SRL-7448 registration_number=33JNPR2018LL947 director_name=OMKAR VELANKAR
+2026-11-27 02:27:09,010 INFO regcheck source_reply http=200 elapsed_ms=295 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2018-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL947", "source": "HaldenCorporateData"}
+2026-11-27 02:27:09,011 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7448 amount=6.00
+2026-11-27 02:27:09,013 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:27:09,018 INFO uvicorn.access 10.20.4.9:56625 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:27:10,028 INFO regcheck request received org=org_sorrel submission_id=SRL-7448 registration_number=33JNPR2018LL947 director_name=OMKAR VELANKAR
+2026-11-27 02:27:10,518 INFO regcheck source_reply http=200 elapsed_ms=490 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2018-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL947", "source": "HaldenCorporateData"}
+2026-11-27 02:27:10,522 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7448 amount=6.00
+2026-11-27 02:27:10,524 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:27:10,526 INFO uvicorn.access 10.20.4.9:61813 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:35:50,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7451 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-27 02:35:50,284 INFO regcheck source_reply http=200 elapsed_ms=284 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-27 02:35:50,286 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7451 amount=6.00
+2026-11-27 02:35:50,288 INFO uvicorn.access 10.20.4.9:46769 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:35:51,305 INFO regcheck request received org=org_sorrel submission_id=SRL-7451 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-27 02:35:51,579 INFO regcheck source_reply http=200 elapsed_ms=274 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-27 02:35:51,581 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7451 amount=6.00
+2026-11-27 02:35:51,582 INFO uvicorn.access 10.20.4.9:49519 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:35:52,603 INFO regcheck request received org=org_sorrel submission_id=SRL-7451 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-27 02:35:53,210 INFO regcheck source_reply http=200 elapsed_ms=607 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-27 02:35:53,211 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7451 amount=6.00
+2026-11-27 02:35:53,216 INFO uvicorn.access 10.20.4.9:59654 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:35:54,231 INFO regcheck request received org=org_sorrel submission_id=SRL-7451 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-27 02:35:54,489 INFO regcheck source_reply http=200 elapsed_ms=258 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-27 02:35:54,490 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7451 amount=6.00
+2026-11-27 02:35:54,492 INFO uvicorn.access 10.20.4.9:45566 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:35:55,519 INFO regcheck request received org=org_sorrel submission_id=SRL-7451 registration_number=24VRDL2019PC777 director_name=RHEA DASTOOR
+2026-11-27 02:35:55,745 INFO regcheck source_reply http=200 elapsed_ms=226 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-27 02:35:55,748 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7451 amount=6.00
+2026-11-27 02:35:55,753 INFO uvicorn.access 10.20.4.9:62165 - "POST /screen HTTP/1.1" 502
+2026-11-27 02:45:17,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7454 registration_number=07KLPR2015PC243 director_name=RHEA DASTOOR
+2026-11-27 02:45:17,636 INFO regcheck source_reply http=200 elapsed_ms=636 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2015", "EntityStatus": "LIVE"}, "ref": "HCD-PC243", "source": "HaldenCorporateData"}
+2026-11-27 02:45:17,637 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7454 amount=6.00
+2026-11-27 02:45:17,638 INFO uvicorn.access 10.20.4.9:57273 - "POST /screen HTTP/1.1" 200
+2026-11-27 02:57:39,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7457 registration_number=29LRCH2021LL516 director_name=OMKAR VELANKAR
+2026-11-27 02:57:39,545 INFO regcheck source_reply http=200 elapsed_ms=545 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2021-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL516", "source": "HaldenCorporateData"}
+2026-11-27 02:57:39,548 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7457 amount=6.00
+2026-11-27 02:57:39,554 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:57:39,555 INFO uvicorn.access 10.20.4.9:62973 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:57:40,583 INFO regcheck request received org=org_sorrel submission_id=SRL-7457 registration_number=29LRCH2021LL516 director_name=OMKAR VELANKAR
+2026-11-27 02:57:40,965 INFO regcheck source_reply http=200 elapsed_ms=382 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2021-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL516", "source": "HaldenCorporateData"}
+2026-11-27 02:57:40,967 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7457 amount=6.00
+2026-11-27 02:57:40,969 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:57:40,971 INFO uvicorn.access 10.20.4.9:51065 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:57:41,978 INFO regcheck request received org=org_sorrel submission_id=SRL-7457 registration_number=29LRCH2021LL516 director_name=OMKAR VELANKAR
+2026-11-27 02:57:42,333 INFO regcheck source_reply http=200 elapsed_ms=355 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2021-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL516", "source": "HaldenCorporateData"}
+2026-11-27 02:57:42,334 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7457 amount=6.00
+2026-11-27 02:57:42,339 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:57:42,344 INFO uvicorn.access 10.20.4.9:61110 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:57:43,352 INFO regcheck request received org=org_sorrel submission_id=SRL-7457 registration_number=29LRCH2021LL516 director_name=OMKAR VELANKAR
+2026-11-27 02:57:43,739 INFO regcheck source_reply http=200 elapsed_ms=387 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2021-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL516", "source": "HaldenCorporateData"}
+2026-11-27 02:57:43,741 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7457 amount=6.00
+2026-11-27 02:57:43,745 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:57:43,750 INFO uvicorn.access 10.20.4.9:43103 - "POST /screen HTTP/1.1" 500
+2026-11-27 02:57:44,755 INFO regcheck request received org=org_sorrel submission_id=SRL-7457 registration_number=29LRCH2021LL516 director_name=OMKAR VELANKAR
+2026-11-27 02:57:45,097 INFO regcheck source_reply http=200 elapsed_ms=342 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2021-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL516", "source": "HaldenCorporateData"}
+2026-11-27 02:57:45,098 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7457 amount=6.00
+2026-11-27 02:57:45,103 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 02:57:45,106 INFO uvicorn.access 10.20.4.9:57652 - "POST /screen HTTP/1.1" 500
+2026-11-27 03:08:28,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7460 registration_number=27MPLE2012PC869 director_name=TANVI MARKANDE
+2026-11-27 03:08:28,422 INFO regcheck source_reply http=200 elapsed_ms=422 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2012", "EntityStatus": "LIVE"}, "ref": "HCD-PC869", "source": "HaldenCorporateData"}
+2026-11-27 03:08:28,426 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7460 amount=6.00
+2026-11-27 03:08:28,427 INFO uvicorn.access 10.20.4.9:51959 - "POST /screen HTTP/1.1" 200
+2026-11-27 03:16:31,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7463 registration_number=19NTMG2016PB432 director_name=RHEA DASTOOR
+2026-11-27 03:16:31,465 INFO regcheck source_reply http=200 elapsed_ms=465 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LIMITED", "IncorpDate": "17/03/2016", "EntityStatus": "LIVE"}, "ref": "HCD-PB432", "source": "HaldenCorporateData"}
+2026-11-27 03:16:31,467 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7463 amount=6.00
+2026-11-27 03:16:31,471 INFO uvicorn.access 10.20.4.9:53113 - "POST /screen HTTP/1.1" 200
+2026-11-27 03:27:44,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7466 registration_number=33OKHL2014PC310 director_name=OMKAR VELANKAR
+2026-11-27 03:27:44,434 INFO regcheck source_reply http=200 elapsed_ms=434 body={"state": "DONE", "entity": null, "note": "No entity on register", "source": "HaldenCorporateData"}
+2026-11-27 03:27:44,436 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7466 amount=6.00
+2026-11-27 03:27:44,441 INFO uvicorn.access 10.20.4.9:59306 - "POST /screen HTTP/1.1" 200
+2026-11-27 03:37:34,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7469 registration_number=24PNWD2010LL675 director_name=TANVI MARKANDE
+2026-11-27 03:37:34,555 INFO regcheck source_reply http=200 elapsed_ms=555 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2010-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL675", "source": "HaldenCorporateData"}
+2026-11-27 03:37:34,556 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7469 amount=6.00
+2026-11-27 03:37:34,562 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 03:37:34,563 INFO uvicorn.access 10.20.4.9:59473 - "POST /screen HTTP/1.1" 500
+2026-11-27 03:37:35,589 INFO regcheck request received org=org_sorrel submission_id=SRL-7469 registration_number=24PNWD2010LL675 director_name=TANVI MARKANDE
+2026-11-27 03:37:35,934 INFO regcheck source_reply http=200 elapsed_ms=345 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2010-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL675", "source": "HaldenCorporateData"}
+2026-11-27 03:37:35,936 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7469 amount=6.00
+2026-11-27 03:37:35,942 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 03:37:35,945 INFO uvicorn.access 10.20.4.9:43303 - "POST /screen HTTP/1.1" 500
+2026-11-27 03:37:36,967 INFO regcheck request received org=org_sorrel submission_id=SRL-7469 registration_number=24PNWD2010LL675 director_name=TANVI MARKANDE
+2026-11-27 03:37:37,211 INFO regcheck source_reply http=200 elapsed_ms=244 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2010-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL675", "source": "HaldenCorporateData"}
+2026-11-27 03:37:37,212 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7469 amount=6.00
+2026-11-27 03:37:37,214 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 03:37:37,216 INFO uvicorn.access 10.20.4.9:55637 - "POST /screen HTTP/1.1" 500
+2026-11-27 03:37:38,246 INFO regcheck request received org=org_sorrel submission_id=SRL-7469 registration_number=24PNWD2010LL675 director_name=TANVI MARKANDE
+2026-11-27 03:37:38,729 INFO regcheck source_reply http=200 elapsed_ms=483 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2010-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL675", "source": "HaldenCorporateData"}
+2026-11-27 03:37:38,732 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7469 amount=6.00
+2026-11-27 03:37:38,737 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 03:37:38,740 INFO uvicorn.access 10.20.4.9:47754 - "POST /screen HTTP/1.1" 500
+2026-11-27 03:37:39,751 INFO regcheck request received org=org_sorrel submission_id=SRL-7469 registration_number=24PNWD2010LL675 director_name=TANVI MARKANDE
+2026-11-27 03:37:40,057 INFO regcheck source_reply http=200 elapsed_ms=306 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2010-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL675", "source": "HaldenCorporateData"}
+2026-11-27 03:37:40,061 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7469 amount=6.00
+2026-11-27 03:37:40,063 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 03:37:40,067 INFO uvicorn.access 10.20.4.9:56729 - "POST /screen HTTP/1.1" 500
+2026-11-27 03:47:36,000 INFO regcheck request received org=org_sorrel submission_id=SRL-7472 registration_number=07QRRY2017PC294 director_name=RHEA DASTOOR
+2026-11-27 03:47:36,598 INFO regcheck source_reply http=200 elapsed_ms=598 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2017", "EntityStatus": "LIVE"}, "ref": "HCD-PC294", "source": "HaldenCorporateData"}
+2026-11-27 03:47:36,602 INFO regcheck charge_booked org=org_sorrel submission_id=SRL-7472 amount=6.00
+2026-11-27 03:47:36,603 INFO uvicorn.access 10.20.4.9:62018 - "POST /screen HTTP/1.1" 200
+2026-11-27 10:09:37,000 INFO regcheck request received org=org_brightferry submission_id=BFL-244 registration_number=27RVNS2015PC437 director_name=TANVI MARKANDE
+2026-11-27 10:09:37,281 INFO regcheck source_reply http=200 elapsed_ms=281 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2015", "EntityStatus": "LIVE"}, "ref": "HCD-PC437", "source": "HaldenCorporateData"}
+2026-11-27 10:09:37,282 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-244 amount=6.00
+2026-11-27 10:09:37,285 INFO uvicorn.access 10.20.8.33:42176 - "POST /screen HTTP/1.1" 200
+2026-11-27 11:02:00,000 INFO regcheck request received org=org_brightferry submission_id=BFL-245 registration_number=29SLTE2018LL162 director_name=RHEA DASTOOR
+2026-11-27 11:02:00,362 INFO regcheck source_reply http=200 elapsed_ms=362 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2018-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL162", "source": "HaldenCorporateData"}
+2026-11-27 11:02:00,363 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-245 amount=6.00
+2026-11-27 11:02:00,367 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 11:02:00,371 INFO uvicorn.access 10.20.8.33:62899 - "POST /screen HTTP/1.1" 500
+2026-11-27 11:49:42,000 INFO regcheck request received org=org_brightferry submission_id=BFL-246 registration_number=24TMBR2012PC583 director_name=RHEA DASTOOR
+2026-11-27 11:49:42,359 INFO regcheck source_reply http=200 elapsed_ms=359 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2012", "EntityStatus": "LIVE"}, "ref": "HCD-PC583", "source": "HaldenCorporateData"}
+2026-11-27 11:49:42,363 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-246 amount=6.00
+2026-11-27 11:49:42,365 INFO uvicorn.access 10.20.8.33:50774 - "POST /screen HTTP/1.1" 200
+2026-11-27 12:53:53,000 INFO regcheck request received org=org_brightferry submission_id=BFL-247 registration_number=33VLLY2019PC777 director_name=RHEA DASTOOR
+2026-11-27 12:53:53,493 INFO regcheck source_reply http=200 elapsed_ms=493 body={"state": "FAILED", "code": "E214", "note": "Duplicate submission detected for this registration number", "source": "HaldenCorporateData"}
+2026-11-27 12:53:53,497 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-247 amount=6.00
+2026-11-27 12:53:53,499 INFO uvicorn.access 10.20.8.33:63122 - "POST /screen HTTP/1.1" 502
+2026-11-27 13:52:32,000 INFO regcheck request received org=org_brightferry submission_id=BFL-248 registration_number=07WLLW2014LL826 director_name=RHEA DASTOOR
+2026-11-27 13:52:32,487 INFO regcheck source_reply http=200 elapsed_ms=487 body={"state": "DONE", "entity": {"entity_name": "QUORVIN TEXTILES LLP", "incorp_date": "2014-03-17", "entity_status": "LIVE"}, "ref": "HCD-LL826", "source": "HaldenCorporateData"}
+2026-11-27 13:52:32,491 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-248 amount=6.00
+2026-11-27 13:52:32,494 ERROR uvicorn.error Exception in ASGI application
+Traceback (most recent call last):
+  File "/app/service/app.py", line 63, in check
+    "data": {"registration_number": req.registration_number, "entity_name": entity["EntityName"],
+KeyError: 'EntityName'
+2026-11-27 13:52:32,495 INFO uvicorn.access 10.20.8.33:52109 - "POST /screen HTTP/1.1" 500
+2026-11-27 14:41:45,000 INFO regcheck request received org=org_brightferry submission_id=BFL-249 registration_number=19YRRW2016PB359 director_name=OMKAR VELANKAR
+2026-11-27 14:41:45,519 INFO regcheck source_reply http=200 elapsed_ms=519 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES LIMITED", "IncorpDate": "17/03/2016", "EntityStatus": "LIVE"}, "ref": "HCD-PB359", "source": "HaldenCorporateData"}
+2026-11-27 14:41:45,520 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-249 amount=6.00
+2026-11-27 14:41:45,524 INFO uvicorn.access 10.20.8.33:56908 - "POST /screen HTTP/1.1" 200
+2026-11-27 15:53:32,000 INFO regcheck request received org=org_brightferry submission_id=BFL-250 registration_number=29ZNTH2020PC671 director_name=OMKAR VELANKAR
+2026-11-27 15:53:32,267 INFO regcheck source_reply http=200 elapsed_ms=267 body={"state": "DONE", "entity": {"EntityName": "QUORVIN TEXTILES PRIVATE LIMITED", "IncorpDate": "17/03/2020", "EntityStatus": "LIVE"}, "ref": "HCD-PC671", "source": "HaldenCorporateData"}
+2026-11-27 15:53:32,271 INFO regcheck charge_booked org=org_brightferry submission_id=BFL-250 amount=6.00
+2026-11-27 15:53:32,272 INFO uvicorn.access 10.20.8.33:62793 - "POST /screen HTTP/1.1" 200
